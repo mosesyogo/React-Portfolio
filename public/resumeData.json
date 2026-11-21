@@ -1,0 +1,183 @@
+{
+  "main": {
+    "name": "Moses Yogo",
+    "occupation": "Front-end-Developer",
+    "description": "I eat, sleep and breathe React",
+    "image": "profilepic.jpg",
+    "bio": "Hi there! I'm Moses Yogo, a front end developer with 2 years of experience building fast, responsive web applications. I work mainly with React, Next.js, TypeScript, and Node.js, and I care about clean interfaces, accessible design, and code that's easy to maintain. I enjoy turning ideas into polished products and exploring how AI can make them more useful. When I'm not coding, I'm learning something new and looking for the next project to build.",
+    "contactmessage": "Get in touch with me!",
+    "email": "mosesyogo76@gmail.com",
+    "phone": "+254 745124662",
+    "address": {
+      "street": "45 Kimathi Street",
+      "city": "Nairobi",
+      "state": "",
+      "zip": "00100"
+    },
+    "website": "",
+    "resumedownload": "/Moses-Yogo-Resume.pdf",
+    "social": [
+      {
+        "name": "facebook",
+        "url": "https://www.facebook.com/Moses.Yogo",
+        "className": "fa fa-facebook"
+      },
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/moses-yogo",
+        "className": "fa fa-linkedin"
+      },
+      {
+        "name": "instagram",
+        "url": "https://www.instagram.com/yogo.2004/",
+        "className": "fa fa-instagram"
+      },
+      {
+        "name": "github",
+        "url": "https://github.com/mosesyogo",
+        "className": "fa fa-github"
+      }
+    ]
+  },
+  "resume": {
+    "skillmessage": "My Programming Language Proficiency",
+    "education": [
+      {
+        "school": "Oriwo Boys High",
+        "degree": "Kenya Certificate of Secondary Education (KCSE)",
+        "graduated": "November 2023",
+        "description": "Completed Form 4 and sat the KCSE examination"
+      }
+    ],
+    "work": [
+      {
+        "company": "Personal Projects",
+        "title": "Web Developer",
+        "years": "2025 - Present",
+        "description": "Cloning all the apps possible. On the way to clone the world!"
+      }
+    ],
+    "skills": [
+      {
+        "name": "ReactJs",
+        "level": "90%"
+      },
+      {
+        "name": "NextJs",
+        "level": "85%"
+      },
+          {
+        "name": "NodeJs",
+        "level": "87%"
+      },
+      {
+        "name": "JavaScript",
+        "level": "90%"
+      },
+         {
+        "name": "TypeScript",
+        "level": "87%"
+      },
+      {
+        "name": "TailwindCSS",
+        "level": "87%"
+      },
+      {
+        "name": "Web Development",
+        "level": "95%"
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": [
+            {
+        "title": "Disney Clone (React JS)",
+        "category": "",
+        "image": "disney.jpg",
+        "url": "https://disney-clone-dun-five.vercel.app/home"
+      },
+      {
+        "title": "Walmart Clone(Next JS)",
+        "category": "",
+        "image": "walmart.jpg",
+        "url": "https://walmart-clone-lovat.vercel.app/"
+      },
+                  {
+        "title": "Tesla Clone (React JS)",
+        "category": "",
+        "image": "tesla.jpg",
+        "url": "https://tesla-clone-template.vercel.app/"
+      },
+      {
+        "title": "AI E-Commerce-App(Next JS)",
+        "category": "",
+        "image": "E-Commerce.jpg",
+        "url": "https://ai-ecommerce-platform-three.vercel.app/"
+      },
+                        {
+        "title": "Netflix Clone (React JS)",
+        "category": "",
+        "image": "netflix.jpg",
+        "url": "https://netflix-clone-nine-steel-18.vercel.app"
+      },
+           {
+        "title": "fitcheck(Next JS)",
+        "category": "",
+        "image": "fitcheck.jpg",
+        "url": "https://fitcheck-hph63xfwi-ai-wardrobe-app.vercel.app/"
+      },
+      {
+        "title": "Youtube Clone (React JS)",
+        "category": "",
+        "image": "youtube.jpg",
+        "url": "https://youtube-clone-lac-theta.vercel.app"
+      },
+        {
+        "title": "Portfolio(Next JS)",
+        "category": "",
+        "image": "portfolio.jpg",
+        "url": "https://portfolio-fuf3.vercel.app"
+        },
+         {
+        "title": "Google Clone (React JS)",
+        "category": "",
+        "image": "google.jpg",
+        "url": "https://google-clone-nine-chi.vercel.app"
+      },
+        {
+        "title": "Covid-19 Tracker (React JS)",
+        "category": "",
+        "image": "covid.jpg",
+        "url": "https://covid-19-tracker-two-mocha.vercel.app"
+      },
+        {
+        "title": "Amazon Clone (React JS)",
+        "category": "",
+        "image": "amazon.jpg",
+        "url": "https://amazon-clone-gamma-pink.vercel.app"
+      },
+        {
+        "title": "Spotify Clone (React JS)",
+        "category": "",
+        "image": "spotify.jpg",
+        "url": "https://spotify-clone-theta-fawn.vercel.app"
+      }
+
+      
+
+
+    ]
+  },
+  "testimonials": {
+    "testimonials": [
+      {
+        "text": "I was really impressed by Moses's projects, especially the way he designs them. The layouts are clean, thoughtful and a pleasure to use.",
+        "user": "Kroy Onyango"
+      },
+      {
+        "text": "I was shocked when I saw Moses building such beautiful projects. I loved them, and the quality of his work really stood out.",
+        "user": "Cornel John"
+      }
+    ]
+  }
+}
