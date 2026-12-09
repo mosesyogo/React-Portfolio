@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
