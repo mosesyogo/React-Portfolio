@@ -4,7 +4,7 @@
     "occupation": "Front-end-Developer",
     "description": "I eat, sleep and breathe React",
     "image": "profilepic.jpg",
-    "bio": "Hi there! I'm Moses Yogo, a front end developer with 2 years of experience building fast, responsive web applications. I work mainly with React, Next.js, TypeScript, and Node.js, and I care about clean interfaces, accessible design, and code that's easy to maintain. I enjoy turning ideas into polished products and exploring how AI can make them more useful. When I'm not coding, I'm learning something new and looking for the next project to build.",
+    "bio": "Hi there! I'm Moses Yogo, a front end developer with 3 years of experience building fast, responsive web applications. I work mainly with React, Next.js, TypeScript, and Node.js, and I care about clean interfaces, accessible design, and code that's easy to maintain. I enjoy turning ideas into polished products and exploring how AI can make them more useful. When I'm not coding, I'm learning something new and looking for the next project to build.",
     "contactmessage": "Get in touch with me!",
     "email": "mosesyogo76@gmail.com",
     "phone": "+254 745124662",
@@ -53,7 +53,7 @@
       {
         "company": "Personal Projects",
         "title": "Web Developer",
-        "years": "2025 - Present",
+        "years": "2024 - Present",
         "description": "Cloning all the apps possible. On the way to clone the world!"
       }
     ],
@@ -161,6 +161,26 @@
         "category": "",
         "image": "spotify.jpg",
         "url": "https://spotify-clone-theta-fawn.vercel.app"
+      },
+              {
+        "title": "AI-Storefront (Next.js)",
+        "category": "",
+        "image": "ai-storefront.jpg",
+        "url": "https://ai-storefront-sanity-context-clerk.vercel.app"
+      },
+
+        {
+        "title": "YOGOMART (Next.js)",
+        "category": "",
+        "image": "yogomart.jpg",
+        "url": "https://yogomart.vercel.app/"
+      },
+
+              {
+        "title": "LMS (Next.js)",
+        "category": "",
+        "image": "lms.jpg",
+        "url": "https://lms-platform-youtube-ofhv8sd6c-ai-wardrobe-app.vercel.app/"
       }
 
       
