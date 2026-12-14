@@ -103,6 +103,12 @@
         "url": "https://property-listing-site.vercel.app/"
       },
             {
+              "title": "Language Tutor App(Next JS)",
+        "category": "",
+        "image": "language-tutor.jpg",
+        "url": "https://language-tutor-app.vercel.app/"
+      },
+            {
         "title": "Disney Clone (React JS)",
         "category": "",
         "image": "disney.jpg",
