@@ -96,6 +96,12 @@
         "image": "Flight-Booking.jpg",
         "url": "https://flight-booking-system-hazel.vercel.app/"
       },
+      {
+              "title": "Property listing site (Next JS)",
+        "category": "",
+        "image": "property.jpg",
+        "url": "https://property-listing-site.vercel.app/"
+      },
             {
         "title": "Disney Clone (React JS)",
         "category": "",
