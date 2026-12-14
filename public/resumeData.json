@@ -90,6 +90,12 @@
   },
   "portfolio": {
     "projects": [
+                 {
+        "title": "AI Flight Booking (Next JS)",
+        "category": "",
+        "image": "Flight-Booking.jpg",
+        "url": "https://flight-booking-system-hazel.vercel.app/"
+      },
             {
         "title": "Disney Clone (React JS)",
         "category": "",
