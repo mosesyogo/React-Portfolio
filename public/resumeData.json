@@ -114,6 +114,12 @@
         "image": "disney.jpg",
         "url": "https://disney-clone-dun-five.vercel.app/home"
       },
+                       {
+        "title": "AI Booking Agent (Next JS)",
+        "category": "",
+        "image": "ai-booking.jpg",
+        "url": "https://ai-booking-agent-4bl7.vercel.app/"
+      },
       {
         "title": "Walmart Clone(Next JS)",
         "category": "",
